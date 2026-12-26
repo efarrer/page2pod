@@ -12,7 +12,7 @@
     "postinstall": "rm -rf node_modules/aws-cdk/lib/init-templates/*/app/go"
   },
   "devDependencies": {
-    "@aws-cdk/assert": "1.126.0",
+    "@aws-cdk/assert": "2.68.0",
     "@types/jest": "^26.0.10",
     "@types/node": "10.17.60",
     "aws-cdk": "1.126.0",
